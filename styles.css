@@ -1,0 +1,31 @@
+body {
+    background: #222222;
+}
+.header  {
+    display: flex;
+    justify-content: center;
+}
+h1, h2 {
+    font-family: "Quantico", sans-serif;
+    font-weight: 500;
+    color: #1640D6;
+    /*color: #00FFDE;*/
+    font-size: 30px;
+}
+.image-container, .btn {
+    display: flex;
+    justify-content: space-evenly;
+}
+button {
+    padding: 10px 20px 10px 20px;
+    border-radius: 10px;
+    font-family: "Quantico", sans-serif;
+    font-weight: 400;
+    border: none;
+    font-size: 20px;
+    color: #1640D6;
+    background-color: #B6F500;
+}
+#one, #two {
+    opacity: 0;
+}
